@@ -10,14 +10,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: dist/snake.svg?color_snake=#ff6b81&color_dots=#1f0c12,#4d0019,#800020,#b3002d,#ff6b81
       - run: python3 scripts/cards.py
         env:
           USER_LOGIN: ${{ github.repository_owner }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: dist/snake.svg?color_snake=#ff6b81&color_dots=#1f0c12,#4d0019,#800020,#b3002d,#ff6b81
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
