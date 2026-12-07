@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AbhiKrish07/AbhiKrish07/output/stats.svg?v=2" width="100%" alt="At a glance" />
+  <img src="https://raw.githubusercontent.com/AbhiKrish07/AbhiKrish07/output/stats.svg?v=3" width="100%" alt="At a glance" />
 </p>
 
 <h3 align="center">Tools I use</h3>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AbhiKrish07/AbhiKrish07/output/projects.svg?v=2" width="100%" alt="Projects" />
+  <img src="https://raw.githubusercontent.com/AbhiKrish07/AbhiKrish07/output/projects.svg?v=3" width="100%" alt="Projects" />
 </p>
 
 <p align="center">
@@ -29,9 +29,9 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AbhiKrish07/AbhiKrish07/output/city.svg?v=2" width="100%" alt="Contribution city" />
+  <img src="https://raw.githubusercontent.com/AbhiKrish07/AbhiKrish07/output/city.svg?v=3" width="100%" alt="Contribution city" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AbhiKrish07/AbhiKrish07/output/snake.svg?v=2" width="100%" alt="Contribution snake" />
+  <img src="https://raw.githubusercontent.com/AbhiKrish07/AbhiKrish07/output/snake.svg?v=3" width="100%" alt="Contribution snake" />
 </p>
