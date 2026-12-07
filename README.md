@@ -1,39 +1,37 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Abhinav Krish — macOS terminal window" />
+  <img src="./assets/banner.svg" width="100%" alt="Abhinav Krish" />
 </p>
 
 <p align="center">
-  <img src="./assets/dock.svg" width="90%" alt="Tech dock" />
-</p>
-
-<table align="center"><tr>
-<td><img height="180" src="https://raw.githubusercontent.com/AbhiKrish07/AbhiKrish07/output/stats.svg" /></td>
-<td><img height="180" src="https://raw.githubusercontent.com/AbhiKrish07/AbhiKrish07/output/langs.svg" /></td>
-</tr></table>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=AbhiKrish07&hide_border=true&border_radius=14&background=14070B&ring=FF6B81&fire=FF6B81&currStreakLabel=FF6B81&sideLabels=FFE4E8&currStreakNum=FFE4E8&sideNums=FFE4E8&dates=C9A3AB" />
-</p>
-
-### ◉ ◉ ◉ &nbsp; Featured
-
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/AbhiKrish07/LEARNLOOPPROD"><b>📚 LearnLoop</b></a><br/><sub>TypeScript · learning platform</sub></td>
-<td width="50%"><a href="https://github.com/AbhiKrish07/capturerecursion"><b>📸 Capture</b></a><br/><sub>TypeScript + Flutter · web &amp; mobile</sub></td>
-</tr>
-<tr>
-<td><a href="https://github.com/AbhiKrish07/IBMQUANT"><b>⚛️ Quantum</b></a><br/><sub>TypeScript · IBM Quantum experiments</sub></td>
-<td><a href="https://github.com/AbhiKrish07/campus_quicksplit"><b>💸 Campus QuickSplit</b></a><br/><sub>Flutter · GDG expense splitter</sub></td>
-</tr>
-</table>
-
-### ◉ ◉ ◉ &nbsp; Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AbhiKrish07/AbhiKrish07/output/snake.svg" alt="snake eating contributions" />
+  I build apps for the web and for phones, mostly with TypeScript, Flutter and Python.<br/>
+  I enjoy hackathons, trying new ideas quickly, and learning about quantum computing.
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AbhiKrish07&color=800020&style=flat-square&label=views" />
+  <img src="https://raw.githubusercontent.com/AbhiKrish07/AbhiKrish07/output/stats.svg" width="100%" alt="At a glance" />
+</p>
+
+<h3 align="center">Tools I use</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,nodejs,tailwind,flutter,dart,python,c,firebase,supabase,git,github,vscode,figma&perline=9&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AbhiKrish07/AbhiKrish07/output/projects.svg" width="100%" alt="Projects" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/AbhiKrish07/LEARNLOOPPROD">LearnLoop</a> ·
+  <a href="https://github.com/AbhiKrish07/capturerecursion">Capture</a> ·
+  <a href="https://github.com/AbhiKrish07/IBMQUANT">Quantum</a> ·
+  <a href="https://github.com/AbhiKrish07/campus_quicksplit">QuickSplit</a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AbhiKrish07/AbhiKrish07/output/city.svg" width="100%" alt="Contribution city" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AbhiKrish07/AbhiKrish07/output/snake.svg" width="100%" alt="Contribution snake" />
 </p>
