@@ -11,9 +11,7 @@
   <style>
     .mono{font-family:'SF Mono',Menlo,Consolas,monospace}
     .sans{font-family:-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif}
-    .ln{opacity:0;animation:in .4s forwards}
-    @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-    .c{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+        .c{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
     .float{animation:fl 6s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-8px)}}
   </style>
 </defs>
@@ -32,11 +30,11 @@
   <text x="60" y="150" class="sans" font-size="58" font-weight="700" fill="url(#shine)">Abhinav Krish</text>
   <text x="62" y="185" class="sans" font-size="18" fill="#d9b8bf">Eating · Coding · Sleeping Occasionally</text>
   <g class="mono" font-size="16">
-    <text x="62" y="240" class="ln" style="animation-delay:.6s"><tspan fill="#ff6b81">➜</tspan> <tspan fill="#7ee0c3">~</tspan> <tspan fill="#ffe4e8">whoami</tspan></text>
-    <text x="62" y="265" class="ln" fill="#c9a3ab" style="animation-delay:1.3s">full-stack &amp; mobile dev · hackathon regular · quantum curious</text>
-    <text x="62" y="300" class="ln" style="animation-delay:2.1s"><tspan fill="#ff6b81">➜</tspan> <tspan fill="#7ee0c3">~</tspan> <tspan fill="#ffe4e8">ls ~/building</tspan></text>
-    <text x="62" y="325" class="ln" fill="#febc2e" style="animation-delay:2.8s">capture/   learnloop/   quicksplit/   quantum/   blitz-v5/</text>
-    <text x="62" y="360" class="ln" style="animation-delay:3.5s"><tspan fill="#ff6b81">➜</tspan> <tspan fill="#7ee0c3">~</tspan> <tspan class="c" fill="#ffe4e8">▋</tspan></text>
+    <text x="62" y="240" opacity="0"><set attributeName="opacity" to="1" begin=".6s" fill="freeze"/><tspan fill="#ff6b81">➜</tspan> <tspan fill="#7ee0c3">~</tspan> <tspan fill="#ffe4e8">whoami</tspan></text>
+    <text x="62" y="265" fill="#c9a3ab" opacity="0"><set attributeName="opacity" to="1" begin="1.3s" fill="freeze"/>full-stack &amp; mobile dev · hackathon regular · quantum curious</text>
+    <text x="62" y="300" opacity="0"><set attributeName="opacity" to="1" begin="2.1s" fill="freeze"/><tspan fill="#ff6b81">➜</tspan> <tspan fill="#7ee0c3">~</tspan> <tspan fill="#ffe4e8">ls ~/building</tspan></text>
+    <text x="62" y="325" fill="#febc2e" opacity="0"><set attributeName="opacity" to="1" begin="2.8s" fill="freeze"/>capture/   learnloop/   quicksplit/   quantum/   blitz-v5/</text>
+    <text x="62" y="360" opacity="0"><set attributeName="opacity" to="1" begin="3.5s" fill="freeze"/><tspan fill="#ff6b81">➜</tspan> <tspan fill="#7ee0c3">~</tspan> <tspan class="c" fill="#ffe4e8">▋</tspan></text>
   </g>
 </g></g>
 </svg>
