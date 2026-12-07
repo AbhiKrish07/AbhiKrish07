@@ -1,64 +1,47 @@
-<!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b0010,50:800020,100:c0394b&height=220&section=header&text=Abhinav%20Krish&fontSize=60&fontColor=ffe4e8&animation=fadeIn&fontAlignY=38&desc=Eating%20%E2%80%A2%20Coding%20%E2%80%A2%20Sleeping%20Occasionally&descAlignY=58&descSize=18" />
+  <img src="./assets/hero.svg" width="100%" alt="Abhinav Krish — macOS terminal window" />
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=C0394B&center=true&vCenter=true&width=600&lines=Full-stack+%26+Mobile+Developer;Building+with+TypeScript%2C+Flutter+%26+Python;Hackathon+regular+%F0%9F%8F%86;Exploring+Quantum+Computing+%E2%9A%9B%EF%B8%8F" />
-  </a>
+  <img src="./assets/dock.svg" width="90%" alt="Tech dock" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AbhiKrish07&color=800020&style=for-the-badge&label=PROFILE+VIEWS" />
-  <img src="https://img.shields.io/github/followers/AbhiKrish07?style=for-the-badge&color=800020&labelColor=2b0010" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=700&color=FF6B81&center=true&vCenter=true&width=620&lines=Building+Capture%2C+LearnLoop+%26+QuickSplit;TypeScript+%E2%80%A2+Flutter+%E2%80%A2+Python;Hackathon+regular+%F0%9F%8F%86;Exploring+quantum+computing+%E2%9A%9B%EF%B8%8F" />
 </p>
 
----
-
-### 🍷 About Me
-
-- 🔭 Building **Capture**, **LearnLoop** and **QuickSplit**
-- ⚛️ Experimenting with **quantum computing** (IBM Quantum)
-- 🏆 Hackathons: GDG, Resonance, Hackatronics, Recursion
-- 🌱 Always shipping the next version (yes, there are five Blitzes)
-
-### 🛠️ Tech Stack
+<table align="center"><tr>
+<td><img height="180" src="https://github-readme-stats.vercel.app/api?username=AbhiKrish07&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=14&bg_color=14070b&title_color=ff6b81&icon_color=c0394b&text_color=ffe4e8&ring_color=ff6b81&custom_title=My%20GitHub%20Stats" /></td>
+<td><img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbhiKrish07&layout=normal&langs_count=6&hide_border=true&border_radius=14&bg_color=14070b&title_color=ff6b81&text_color=ffe4e8&custom_title=Most%20Used%20Languages" /></td>
+</tr></table>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,nodejs,flutter,dart,python,c,firebase,supabase,tailwind,git,github,vscode&perline=9&theme=dark" />
+  <img src="https://streak-stats.demolab.com?user=AbhiKrish07&hide_border=true&border_radius=14&background=14070B&ring=FF6B81&fire=FF6B81&currStreakLabel=FF6B81&sideLabels=FFE4E8&currStreakNum=FFE4E8&sideNums=FFE4E8&dates=C9A3AB" />
 </p>
 
-### 🚀 Featured Projects
+### ◉ ◉ ◉ &nbsp; Featured
 
-| Project | Stack | What it is |
-|---|---|---|
-| [**LearnLoop**](https://github.com/AbhiKrish07/LEARNLOOPPROD) | TypeScript | Learning platform |
-| [**Capture**](https://github.com/AbhiKrish07/capturerecursion) | TypeScript · Flutter | Capture app (web + mobile) |
-| [**Quantum**](https://github.com/AbhiKrish07/IBMQUANT) | TypeScript | IBM Quantum experiments |
-| [**Campus QuickSplit**](https://github.com/AbhiKrish07/campus_quicksplit) | Flutter / Dart | GDG expense-splitting app |
-| [**Blitz**](https://github.com/AbhiKrish07/blitzv5) | HTML / JS | AI assistant, v5 and counting |
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/AbhiKrish07/LEARNLOOPPROD"><b>📚 LearnLoop</b></a><br/><sub>TypeScript · learning platform</sub></td>
+<td width="50%"><a href="https://github.com/AbhiKrish07/capturerecursion"><b>📸 Capture</b></a><br/><sub>TypeScript + Flutter · web &amp; mobile</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/AbhiKrish07/IBMQUANT"><b>⚛️ Quantum</b></a><br/><sub>TypeScript · IBM Quantum experiments</sub></td>
+<td><a href="https://github.com/AbhiKrish07/campus_quicksplit"><b>💸 Campus QuickSplit</b></a><br/><sub>Flutter · GDG expense splitter</sub></td>
+</tr>
+</table>
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AbhiKrish07&show_icons=true&hide_border=true&bg_color=1a000a&title_color=ff6b81&icon_color=c0394b&text_color=ffe4e8" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbhiKrish07&layout=compact&hide_border=true&bg_color=1a000a&title_color=ff6b81&text_color=ffe4e8" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=AbhiKrish07&hide_border=true&background=1A000A&ring=C0394B&fire=FF6B81&currStreakLabel=FF6B81&sideLabels=FFE4E8&currStreakNum=FFE4E8&sideNums=FFE4E8&dates=C0394B" />
-</p>
-
-### 📈 Contribution Graph
+### ◉ ◉ ◉ &nbsp; Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AbhiKrish07&bg_color=1a000a&color=ffe4e8&line=c0394b&point=ff6b81&area=true&area_color=800020&hide_border=true" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AbhiKrish07&bg_color=14070b&color=ffe4e8&line=ff6b81&point=ffffff&area=true&area_color=800020&hide_border=true&radius=14" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AbhiKrish07/AbhiKrish07/output/snake.svg" alt="snake" />
+  <img src="https://raw.githubusercontent.com/AbhiKrish07/AbhiKrish07/output/snake.svg" alt="snake eating contributions" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c0394b,50:800020,100:2b0010&height=120&section=footer" />
+  <img src="https://komarev.com/ghpvc/?username=AbhiKrish07&color=800020&style=flat-square&label=views" />
 </p>
