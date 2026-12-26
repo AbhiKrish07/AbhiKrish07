@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="344" viewBox="0 0 900 344">
+<defs><linearGradient id="e" x1="0" x2="1" spreadMethod="repeat"><stop offset="0" stop-color="#7ee787"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#7ee787"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="0 0;1 0" dur="6s" repeatCount="indefinite"/></linearGradient>
+<style>.f{animation:up .7s ease-out backwards}@keyframes up{from{opacity:0;transform:translateY(8px)}}</style></defs>
+<rect x="1" y="1" width="898" height="342" rx="16" fill="#0b0d17" stroke="url(#e)" stroke-width="1.5"/>
+<text x="24" y="34" font-family="Menlo,Consolas,monospace" font-size="12" letter-spacing="3" fill="#7ee787">PROJECTS</text>
+<text x="876" y="34" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="12" fill="#8b93b8">4 featured</text>
+<line x1="24" x2="876" y1="48" y2="48" stroke="#272b45"/><g class="f" style="animation-delay:0.0s"><rect x="24" y="66" width="420" height="118" rx="12" fill="#12152a" stroke="#272b45"/>
+<circle cx="428" cy="82" r="3.5" fill="#7ee787"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="44" y="100" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#e6edf3">LearnLoop</text>
+<text x="44" y="122" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#8b93b8">A place to learn and practise new topics</text>
+<rect x="44" y="138" width="93.0" height="20" rx="10" fill="none" stroke="#3178c6"/>
+<text x="53" y="152" font-family="Menlo,Consolas,monospace" font-size="11" fill="#3178c6">TypeScript</text>
+<text x="44" y="174" font-family="Menlo,Consolas,monospace" font-size="11" fill="#8b93b8">updated 2mo ago</text>
+<circle cx="394" cy="132" r="22" fill="none" stroke="#272b45" stroke-width="5"/>
+<circle cx="394" cy="132" r="22" fill="none" stroke="#3178c6" stroke-width="5" stroke-linecap="round" transform="rotate(-90 394 132)" stroke-dasharray="138.2" stroke-dashoffset="47.0">
+<animate attributeName="stroke-dashoffset" from="138.2" to="47.0" dur="1.2s" fill="freeze"/></circle>
+<text x="394" y="136" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="11" fill="#e6edf3">66%</text></g><g class="f" style="animation-delay:0.15s"><rect x="456" y="66" width="420" height="118" rx="12" fill="#12152a" stroke="#272b45"/>
+<circle cx="860" cy="82" r="3.5" fill="#7ee787"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="476" y="100" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#e6edf3">Capture</text>
+<text x="476" y="122" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#8b93b8">Save and organise moments on web and phone</text>
+<rect x="476" y="138" width="93.0" height="20" rx="10" fill="none" stroke="#3178c6"/>
+<text x="485" y="152" font-family="Menlo,Consolas,monospace" font-size="11" fill="#3178c6">TypeScript</text>
+<text x="476" y="174" font-family="Menlo,Consolas,monospace" font-size="11" fill="#8b93b8">updated 3mo ago</text>
+<circle cx="826" cy="132" r="22" fill="none" stroke="#272b45" stroke-width="5"/>
+<circle cx="826" cy="132" r="22" fill="none" stroke="#3178c6" stroke-width="5" stroke-linecap="round" transform="rotate(-90 826 132)" stroke-dasharray="138.2" stroke-dashoffset="49.8">
+<animate attributeName="stroke-dashoffset" from="138.2" to="49.8" dur="1.2s" fill="freeze"/></circle>
+<text x="826" y="136" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="11" fill="#e6edf3">64%</text></g><g class="f" style="animation-delay:0.3s"><rect x="24" y="198" width="420" height="118" rx="12" fill="#12152a" stroke="#272b45"/>
+<circle cx="428" cy="214" r="3.5" fill="#7ee787"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="44" y="232" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#e6edf3">Quantum</text>
+<text x="44" y="254" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#8b93b8">Experiments with IBM quantum computers</text>
+<rect x="44" y="270" width="93.0" height="20" rx="10" fill="none" stroke="#3178c6"/>
+<text x="53" y="284" font-family="Menlo,Consolas,monospace" font-size="11" fill="#3178c6">TypeScript</text>
+<text x="44" y="306" font-family="Menlo,Consolas,monospace" font-size="11" fill="#8b93b8">updated 2mo ago</text>
+<circle cx="394" cy="264" r="22" fill="none" stroke="#272b45" stroke-width="5"/>
+<circle cx="394" cy="264" r="22" fill="none" stroke="#3178c6" stroke-width="5" stroke-linecap="round" transform="rotate(-90 394 264)" stroke-dasharray="138.2" stroke-dashoffset="63.6">
+<animate attributeName="stroke-dashoffset" from="138.2" to="63.6" dur="1.2s" fill="freeze"/></circle>
+<text x="394" y="268" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="11" fill="#e6edf3">54%</text></g><g class="f" style="animation-delay:0.44999999999999996s"><rect x="456" y="198" width="420" height="118" rx="12" fill="#12152a" stroke="#272b45"/>
+<circle cx="860" cy="214" r="3.5" fill="#7ee787"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="476" y="232" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#e6edf3">QuickSplit</text>
+<text x="476" y="254" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#8b93b8">Split shared costs with friends on campus</text>
+<rect x="476" y="270" width="48.0" height="20" rx="10" fill="none" stroke="#00B4AB"/>
+<text x="485" y="284" font-family="Menlo,Consolas,monospace" font-size="11" fill="#00B4AB">Dart</text>
+<text x="476" y="306" font-family="Menlo,Consolas,monospace" font-size="11" fill="#8b93b8">updated 3mo ago</text>
+<circle cx="826" cy="264" r="22" fill="none" stroke="#272b45" stroke-width="5"/>
+<circle cx="826" cy="264" r="22" fill="none" stroke="#00B4AB" stroke-width="5" stroke-linecap="round" transform="rotate(-90 826 264)" stroke-dasharray="138.2" stroke-dashoffset="15.2">
+<animate attributeName="stroke-dashoffset" from="138.2" to="15.2" dur="1.2s" fill="freeze"/></circle>
+<text x="826" y="268" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="11" fill="#e6edf3">89%</text></g></svg>
